@@ -1,0 +1,296 @@
+```html
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>La Bella - Restaurant</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+    <header>
+        <nav class="navbar">
+
+            <div class="logo">
+                La Bella
+            </div>
+
+            <ul class="nav-links">
+                <li><a href="#accueil">Accueil</a></li>
+                <li><a href="#about">À propos</a></li>
+                <li><a href="#menu">Menu</a></li>
+                <li><a href="#gallery">Galerie</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+
+            <button class="menu-btn" id="menuBtn">☰</button>
+
+        </nav>
+    </header>
+
+
+    <!-- ACCUEIL -->
+    <section id="accueil" class="hero">
+
+        <div class="hero-content">
+
+            <p class="welcome">BIENVENUE CHEZ</p>
+
+            <h1>La Bella</h1>
+
+            <p>
+                Une cuisine délicieuse, préparée avec passion
+                et des produits frais.
+            </p>
+
+            <a href="#menu" class="btn">
+                Découvrir le menu
+            </a>
+
+        </div>
+
+    </section>
+
+
+    <!-- À PROPOS -->
+    <section id="about">
+
+        <h2 class="section-title">À propos de nous</h2>
+
+        <div class="about-container">
+
+            <img
+                src="https://images.unsplash.com/photo-1555396273-367ea4eb4db5"
+                alt="Restaurant La Bella">
+
+            <div class="about-text">
+
+                <h3>Une expérience unique</h3>
+
+                <p>
+                    La Bella est un restaurant chaleureux qui vous
+                    propose une cuisine authentique et savoureuse.
+                </p>
+
+                <p>
+                    Notre chef sélectionne soigneusement les produits
+                    afin de vous offrir des plats frais et de qualité.
+                </p>
+
+                <a href="#contact" class="btn">
+                    Nous contacter
+                </a>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- MENU -->
+    <section id="menu" class="menu-section">
+
+        <h2 class="section-title">Notre Menu</h2>
+
+        <div class="menu-container">
+
+            <div class="menu-card">
+
+                <div class="menu-icon">🍕</div>
+
+                <h3>Pizza Margherita</h3>
+
+                <p>
+                    Tomate, mozzarella, basilic frais
+                    et huile d'olive.
+                </p>
+
+                <span>55 DH</span>
+
+            </div>
+
+
+            <div class="menu-card">
+
+                <div class="menu-icon">🍝</div>
+
+                <h3>Pasta Carbonara</h3>
+
+                <p>
+                    Pâtes fraîches, sauce crémeuse,
+                    parmesan et bacon.
+                </p>
+
+                <span>65 DH</span>
+
+            </div>
+
+
+            <div class="menu-card">
+
+                <div class="menu-icon">🥩</div>
+
+                <h3>Grillade Royale</h3>
+
+                <p>
+                    Viande grillée accompagnée
+                    de légumes frais.
+                </p>
+
+                <span>95 DH</span>
+
+            </div>
+
+
+            <div class="menu-card">
+
+                <div class="menu-icon">🥗</div>
+
+                <h3>Salade César</h3>
+
+                <p>
+                    Poulet grillé, salade, parmesan
+                    et sauce César.
+                </p>
+
+                <span>45 DH</span>
+
+            </div>
+
+
+            <div class="menu-card">
+
+                <div class="menu-icon">🍲</div>
+
+                <h3>Lasagnes</h3>
+
+                <p>
+                    Lasagnes maison avec viande,
+                    tomate et fromage.
+                </p>
+
+                <span>70 DH</span>
+
+            </div>
+
+
+            <div class="menu-card">
+
+                <div class="menu-icon">🍰</div>
+
+                <h3>Tiramisu</h3>
+
+                <p>
+                    Dessert italien au café
+                    et mascarpone.
+                </p>
+
+                <span>35 DH</span>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- GALERIE -->
+    <section id="gallery">
+
+        <h2 class="section-title">Galerie</h2>
+
+        <div class="gallery">
+
+            <img src="https://images.unsplash.com/photo-1515003197210-e0cd71810b5f"
+                 alt="Plat restaurant">
+
+            <img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38"
+                 alt="Pizza">
+
+            <img src="https://images.unsplash.com/photo-1540189549336-e6e99c3679fe"
+                 alt="Salade">
+
+            <img src="https://images.unsplash.com/photo-1579684947550-22e945225d9a"
+                 alt="Plat">
+
+        </div>
+
+    </section>
+
+
+    <!-- CONTACT -->
+    <section id="contact" class="contact-section">
+
+        <h2 class="section-title">Contactez-nous</h2>
+
+        <div class="contact-container">
+
+            <div class="contact-info">
+
+                <h3>La Bella Restaurant</h3>
+
+                <p>📍 25 Avenue Mohammed V, Tanger</p>
+
+                <p>📞 +212 6 12 34 56 78</p>
+
+                <p>✉️ contact@labella.ma</p>
+
+                <p>🕐 12:00 - 23:00</p>
+
+            </div>
+
+
+            <form id="contactForm">
+
+                <input
+                    type="text"
+                    id="name"
+                    placeholder="Votre nom"
+                    required>
+
+                <input
+                    type="email"
+                    id="email"
+                    placeholder="Votre email"
+                    required>
+
+                <textarea
+                    id="message"
+                    placeholder="Votre message"
+                    required>
+                </textarea>
+
+                <button type="submit">
+                    Envoyer
+                </button>
+
+            </form>
+
+        </div>
+
+    </section>
+
+
+    <!-- FOOTER -->
+    <footer>
+
+        <p>
+            © 2026 La Bella Restaurant.
+            Tous droits réservés.
+        </p>
+
+    </footer>
+
+
+    <script src="script.js"></script>
+
+</body>
+</html>
+```
